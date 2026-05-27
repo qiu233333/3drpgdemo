@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 543a9eb2f4821ae4caae29f21d4cc248, type: 3}
+  m_Name: medicine
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeData
+  recipeName: "\u4EFB\u52A1\u836F\u6C34"
+  ignorePosition: 0
+  materials:
+  - {fileID: 11400000, guid: 60a57d976efd68d4aa12a3b0c1b3b5ce, type: 2}
+  - {fileID: 11400000, guid: c9f942f3e08a8194c8364707813fe3a5, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  result: {fileID: 11400000, guid: 29663bc51959f1641a67bc56ff4e6fea, type: 2}
